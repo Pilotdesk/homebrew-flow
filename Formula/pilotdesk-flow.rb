@@ -9,9 +9,9 @@
 class PilotdeskFlow < Formula
   desc "Pilotdesk flow CLI for isolated dev environments"
   homepage "https://github.com/Pilotdesk/pilotdesk-flow-cli"
-  url      "https://storage.googleapis.com/pilotdesk-flow-releases-swivel-labs/v0.53.1/pilotdesk-flow-v0.53.1.tar.gz"
-  sha256   "27b018bcd131a3dcbf564a3be4d28a171240aad0fcae0af80e7743be36686108"
-  version  "0.53.1"
+  url      "https://storage.googleapis.com/pilotdesk-flow-releases-swivel-labs/v0.54.0/pilotdesk-flow-v0.54.0.tar.gz"
+  sha256   "9560b8660ce9f6f8ade8c79aa8aa98deaac03ad7580600ed64e2a1bd8b670fce"
+  version  "0.54.0"
   license  "MIT"
 
   depends_on "caddy"
